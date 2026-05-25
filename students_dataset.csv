@@ -1,0 +1,21 @@
+StudentID,Name,Age,Gender,Department,CGPA,Attendance(%),Scholarship,MonthlyFee,City,PassFail
+1,Aarav Shah,20,Male,Computer Science,8.5,92,Yes,5000,Mumbai,Pass
+2,Priya Mehta,21,Female,Electronics,7.2,85,No,4500,Delhi,Pass
+3,Rohit Verma,22,Male,Mechanical,6.8,78,No,4000,Pune,Pass
+4,Sneha Patel,20,Female,Computer Science,9.1,95,Yes,5000,Ahmedabad,Pass
+5,Amit Kumar,23,Male,Civil,5.5,60,No,3500,Jaipur,Fail
+6,Neha Singh,21,Female,Electronics,8.0,88,Yes,4500,Delhi,Pass
+7,Vikas Rao,22,Male,Computer Science,7.5,80,No,5000,Bangalore,Pass
+8,Pooja Nair,20,Female,Mechanical,6.2,70,No,4000,Chennai,Fail
+9,Karan Joshi,24,Male,Civil,7.8,83,No,3500,Mumbai,Pass
+10,Ananya Iyer,21,Female,Computer Science,9.5,98,Yes,5000,Hyderabad,Pass
+11,Suresh Pillai,23,Male,Electronics,6.0,65,No,4500,Kochi,Fail
+12,Meera Desai,22,Female,Civil,7.0,75,No,3500,Surat,Pass
+13,Rahul Gupta,21,Male,Computer Science,8.2,90,Yes,5000,Lucknow,Pass
+14,Divya Sharma,20,Female,Mechanical,5.8,62,No,4000,Bhopal,Fail
+15,Arjun Malhotra,22,Male,Electronics,8.8,93,Yes,4500,Chandigarh,Pass
+16,Lakshmi Reddy,21,Female,Computer Science,7.9,87,No,5000,Hyderabad,Pass
+17,Sanjay Tiwari,23,Male,Civil,6.5,72,No,3500,Patna,Pass
+18,Kavya Menon,20,Female,Electronics,9.0,96,Yes,4500,Kochi,Pass
+19,Deepak Chauhan,24,Male,Mechanical,5.2,55,No,4000,Agra,Fail
+20,Ritu Saxena,22,Female,Computer Science,8.7,91,Yes,5000,Noida,Pass
